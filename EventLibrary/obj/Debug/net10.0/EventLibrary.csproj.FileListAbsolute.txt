@@ -1,0 +1,12 @@
+/Users/user/RiderProjects/10homework/EventLibrary/bin/Debug/net10.0/EventLibrary.deps.json
+/Users/user/RiderProjects/10homework/EventLibrary/bin/Debug/net10.0/EventLibrary.dll
+/Users/user/RiderProjects/10homework/EventLibrary/bin/Debug/net10.0/EventLibrary.pdb
+/Users/user/RiderProjects/10homework/EventLibrary/obj/Debug/net10.0/EventLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/RiderProjects/10homework/EventLibrary/obj/Debug/net10.0/EventLibrary.AssemblyInfoInputs.cache
+/Users/user/RiderProjects/10homework/EventLibrary/obj/Debug/net10.0/EventLibrary.AssemblyInfo.cs
+/Users/user/RiderProjects/10homework/EventLibrary/obj/Debug/net10.0/EventLibrary.csproj.CoreCompileInputs.cache
+/Users/user/RiderProjects/10homework/EventLibrary/obj/Debug/net10.0/EventLibrary.sourcelink.json
+/Users/user/RiderProjects/10homework/EventLibrary/obj/Debug/net10.0/EventLibrary.dll
+/Users/user/RiderProjects/10homework/EventLibrary/obj/Debug/net10.0/refint/EventLibrary.dll
+/Users/user/RiderProjects/10homework/EventLibrary/obj/Debug/net10.0/EventLibrary.pdb
+/Users/user/RiderProjects/10homework/EventLibrary/obj/Debug/net10.0/ref/EventLibrary.dll
