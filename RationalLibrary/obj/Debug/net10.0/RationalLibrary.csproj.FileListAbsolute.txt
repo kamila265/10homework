@@ -1,0 +1,12 @@
+/Users/user/RiderProjects/10homework/RationalLibrary/bin/Debug/net10.0/RationalLibrary.deps.json
+/Users/user/RiderProjects/10homework/RationalLibrary/bin/Debug/net10.0/RationalLibrary.dll
+/Users/user/RiderProjects/10homework/RationalLibrary/bin/Debug/net10.0/RationalLibrary.pdb
+/Users/user/RiderProjects/10homework/RationalLibrary/obj/Debug/net10.0/RationalLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/RiderProjects/10homework/RationalLibrary/obj/Debug/net10.0/RationalLibrary.AssemblyInfoInputs.cache
+/Users/user/RiderProjects/10homework/RationalLibrary/obj/Debug/net10.0/RationalLibrary.AssemblyInfo.cs
+/Users/user/RiderProjects/10homework/RationalLibrary/obj/Debug/net10.0/RationalLibrary.csproj.CoreCompileInputs.cache
+/Users/user/RiderProjects/10homework/RationalLibrary/obj/Debug/net10.0/RationalLibrary.sourcelink.json
+/Users/user/RiderProjects/10homework/RationalLibrary/obj/Debug/net10.0/RationalLibrary.dll
+/Users/user/RiderProjects/10homework/RationalLibrary/obj/Debug/net10.0/refint/RationalLibrary.dll
+/Users/user/RiderProjects/10homework/RationalLibrary/obj/Debug/net10.0/RationalLibrary.pdb
+/Users/user/RiderProjects/10homework/RationalLibrary/obj/Debug/net10.0/ref/RationalLibrary.dll
