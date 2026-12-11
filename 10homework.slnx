@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BankLibrary/BankLibrary.csproj" />
+  <Project Path="BankTest/BankTest.csproj" />
+</Solution>
