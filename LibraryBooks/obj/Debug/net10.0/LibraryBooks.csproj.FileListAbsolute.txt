@@ -1,0 +1,12 @@
+/Users/user/RiderProjects/10homework/LibraryBooks/bin/Debug/net10.0/LibraryBooks.deps.json
+/Users/user/RiderProjects/10homework/LibraryBooks/bin/Debug/net10.0/LibraryBooks.dll
+/Users/user/RiderProjects/10homework/LibraryBooks/bin/Debug/net10.0/LibraryBooks.pdb
+/Users/user/RiderProjects/10homework/LibraryBooks/obj/Debug/net10.0/LibraryBooks.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/RiderProjects/10homework/LibraryBooks/obj/Debug/net10.0/LibraryBooks.AssemblyInfoInputs.cache
+/Users/user/RiderProjects/10homework/LibraryBooks/obj/Debug/net10.0/LibraryBooks.AssemblyInfo.cs
+/Users/user/RiderProjects/10homework/LibraryBooks/obj/Debug/net10.0/LibraryBooks.csproj.CoreCompileInputs.cache
+/Users/user/RiderProjects/10homework/LibraryBooks/obj/Debug/net10.0/LibraryBooks.sourcelink.json
+/Users/user/RiderProjects/10homework/LibraryBooks/obj/Debug/net10.0/LibraryBooks.dll
+/Users/user/RiderProjects/10homework/LibraryBooks/obj/Debug/net10.0/refint/LibraryBooks.dll
+/Users/user/RiderProjects/10homework/LibraryBooks/obj/Debug/net10.0/LibraryBooks.pdb
+/Users/user/RiderProjects/10homework/LibraryBooks/obj/Debug/net10.0/ref/LibraryBooks.dll
