@@ -1,0 +1,11 @@
+/Users/user/RiderProjects/10homework/BankLibrary/bin/Debug/net10.0/BankLibrary.deps.json
+/Users/user/RiderProjects/10homework/BankLibrary/bin/Debug/net10.0/BankLibrary.dll
+/Users/user/RiderProjects/10homework/BankLibrary/bin/Debug/net10.0/BankLibrary.pdb
+/Users/user/RiderProjects/10homework/BankLibrary/obj/Debug/net10.0/BankLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/RiderProjects/10homework/BankLibrary/obj/Debug/net10.0/BankLibrary.AssemblyInfoInputs.cache
+/Users/user/RiderProjects/10homework/BankLibrary/obj/Debug/net10.0/BankLibrary.AssemblyInfo.cs
+/Users/user/RiderProjects/10homework/BankLibrary/obj/Debug/net10.0/BankLibrary.csproj.CoreCompileInputs.cache
+/Users/user/RiderProjects/10homework/BankLibrary/obj/Debug/net10.0/BankLibrary.dll
+/Users/user/RiderProjects/10homework/BankLibrary/obj/Debug/net10.0/refint/BankLibrary.dll
+/Users/user/RiderProjects/10homework/BankLibrary/obj/Debug/net10.0/BankLibrary.pdb
+/Users/user/RiderProjects/10homework/BankLibrary/obj/Debug/net10.0/ref/BankLibrary.dll
