@@ -1,0 +1,12 @@
+/Users/user/RiderProjects/10homework/HobbyLibrary/bin/Debug/net10.0/HobbyLibrary.deps.json
+/Users/user/RiderProjects/10homework/HobbyLibrary/bin/Debug/net10.0/HobbyLibrary.dll
+/Users/user/RiderProjects/10homework/HobbyLibrary/bin/Debug/net10.0/HobbyLibrary.pdb
+/Users/user/RiderProjects/10homework/HobbyLibrary/obj/Debug/net10.0/HobbyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/RiderProjects/10homework/HobbyLibrary/obj/Debug/net10.0/HobbyLibrary.AssemblyInfoInputs.cache
+/Users/user/RiderProjects/10homework/HobbyLibrary/obj/Debug/net10.0/HobbyLibrary.AssemblyInfo.cs
+/Users/user/RiderProjects/10homework/HobbyLibrary/obj/Debug/net10.0/HobbyLibrary.csproj.CoreCompileInputs.cache
+/Users/user/RiderProjects/10homework/HobbyLibrary/obj/Debug/net10.0/HobbyLibrary.sourcelink.json
+/Users/user/RiderProjects/10homework/HobbyLibrary/obj/Debug/net10.0/HobbyLibrary.dll
+/Users/user/RiderProjects/10homework/HobbyLibrary/obj/Debug/net10.0/refint/HobbyLibrary.dll
+/Users/user/RiderProjects/10homework/HobbyLibrary/obj/Debug/net10.0/HobbyLibrary.pdb
+/Users/user/RiderProjects/10homework/HobbyLibrary/obj/Debug/net10.0/ref/HobbyLibrary.dll
